@@ -4,9 +4,9 @@
 
 Syntaxe standardisée des commits : <type>(<scope>): <description>
 
-### Les <type>:
+### Les types:
 	
-feat => feature 
+feat => feature
 fix => bug fix
 doc => documentation
 refactor => improve code
@@ -14,11 +14,11 @@ test => when adding missing tests
 chore => maintain devops, librairy
 spike => research
 
-### Le <scope>:
+### Le scope:
 	
 Le scope peut être: project, front ou back
 
-### La <description>:
+### La description:
 
 Doit être au présent, en anglais, sans majuscule et expliquer ce que fait le commit
 
