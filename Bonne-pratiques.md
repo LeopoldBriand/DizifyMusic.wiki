@@ -2,7 +2,7 @@
 
 ## Commits
 
-Syntaxe standardisée des commits : <type>(<scope>): <description>
+Syntaxe standardisée des commits : type(scope): description
 
 ### Les types:
 	
