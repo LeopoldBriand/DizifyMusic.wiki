@@ -17,6 +17,8 @@
 
 ## REQUETES DE CONSTRUCTION DE LA BASE
 
+_Remplacer tous les symboles ' par `_
+
 ```
 CREATE TABLE 'users' (
   'id' int PRIMARY KEY AUTO_INCREMENT,
