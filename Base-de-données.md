@@ -1,6 +1,21 @@
+## CREATION DE LA BASE
+
+* _Télécharger la base 10.5 pour WindowsX64 via https://cutt.ly/7gJ507j_
+* _Installer la base en cochant l'encodage UTF-8_
+* _Se rendre dans le dossier d'installation, descendre dans le dossier bin en ligne de commandes (mode administrateur), et lancer les commandes suivantes :_
+
+#### NE PAS METTRE D'ESPACE entre -p et le mot de passe !
+* mariadb.exe -u root -proot
+* create database Dizify;
+* use Dizify;
+
+## SCHEMA DE LA BASE
+
 ![DisifyBDD (1)](https://user-images.githubusercontent.com/24312882/98382425-7acfb200-204b-11eb-992c-23a4bf82bd38.png)
 
 [DisifyBDD.pdf](https://github.com/LeopoldBriand-bot/DizifyMusic/files/5501937/Disify.pdf)
+
+## REQUETES DE CONSTRUCTION DE LA BASE
 
 ```
 CREATE TABLE 'users' (
