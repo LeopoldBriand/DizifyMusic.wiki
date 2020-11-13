@@ -26,7 +26,7 @@ CREATE TABLE 'users' (
   'avatar_img' varchar(255),
   'birth_date' datetime,
   'email' varchar(255),
-  'password' password
+  'password' varchar(255)
 );
 
 CREATE TABLE 'albums' (
