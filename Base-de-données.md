@@ -11,9 +11,9 @@
 
 ## SCHEMA DE LA BASE
 
-![DisifyBDD (1)](https://user-images.githubusercontent.com/24312882/98382425-7acfb200-204b-11eb-992c-23a4bf82bd38.png)
+![Dizify Digramme](https://user-images.githubusercontent.com/24312882/99049831-9c72f100-2597-11eb-97f2-6199c89305ea.png)
 
-[DisifyBDD.pdf](https://github.com/LeopoldBriand-bot/DizifyMusic/files/5501937/Disify.pdf)
+[Dizify Digramme.pdf](https://github.com/LeopoldBriand-bot/DizifyMusic/files/5535784/Dizify.Digramme.pdf)
 
 ## REQUETES DE CONSTRUCTION DE LA BASE
 
