@@ -25,7 +25,8 @@ CREATE TABLE 'users' (
   'nick_name' varchar(255),
   'avatar_img' varchar(255),
   'birth_date' datetime,
-  'email' varchar(255)
+  'email' varchar(255),
+  'password' password
 );
 
 CREATE TABLE 'albums' (
@@ -97,4 +98,5 @@ ALTER TABLE 'playlists' ADD FOREIGN KEY ('id_playlist') REFERENCES 'playlists_jo
 ALTER TABLE 'playlists' ADD FOREIGN KEY ('song_id') REFERENCES 'songs' ('id');
 
 ALTER TABLE 'playlists_join' ADD FOREIGN KEY ('user_id') REFERENCES 'users' ('id');
+
 ```
